@@ -1,5 +1,5 @@
 proxies:
-- name: 🇸🇬SG-157.230.36.235-0010
+- name: 🇸🇬SG-157.230.36.235-0004
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -14,7 +14,7 @@ proxies:
     headers:
       Host: 157.230.36.235
   udp: true
-- name: 🇸🇬SG-129.150.44.64-0097
+- name: 🇸🇬SG-129.150.44.64-0105
   server: cvs-deo.shopeemobile.com
   port: 46075
   type: vmess
@@ -29,7 +29,7 @@ proxies:
     headers:
       Host: 129.150.44.64
   udp: true
-- name: 🇸🇬SG-15.235.147.186-0106
+- name: 🇸🇬SG-15.235.147.186-0113
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -44,7 +44,7 @@ proxies:
     headers:
       Host: 15.235.147.186
   udp: true
-- name: 🇸🇬SG-8.222.172.146-1380
+- name: 🇸🇬SG-8.222.172.146-1362
   server: cvs-deo.shopeemobile.com
   port: 54327
   type: vmess
@@ -59,7 +59,7 @@ proxies:
     headers:
       Host: 8.222.172.146
   udp: true
-- name: 🇸🇬SG-139.180.211.152-1474
+- name: 🇸🇬SG-139.180.211.152-1456
   server: cvs-deo.shopeemobile.com
   port: 16737
   type: vmess
@@ -74,7 +74,7 @@ proxies:
     headers:
       Host: m.twitter.com
   udp: true
-- name: 🇸🇬SG-139.180.211.152-1475
+- name: 🇸🇬SG-139.180.211.152-1457
   server: cvs-deo.shopeemobile.com
   port: 18063
   type: vmess
@@ -89,7 +89,7 @@ proxies:
     headers:
       Host: m.zoom.us
   udp: true
-- name: 🇸🇬SG-134.122.184.88-1612
+- name: 🇸🇬SG-134.122.184.88-1594
   server: cvs-deo.shopeemobile.com
   port: 48885
   type: vmess
@@ -104,7 +104,7 @@ proxies:
     headers:
       Host: www.13146165.xyz
   udp: true
-- name: 🇸🇬SG-104.248.148.147-1776
+- name: 🇸🇬SG-104.248.148.147-1758
   server: cvs-deo.shopeemobile.com
   port: 21888
   type: vmess
@@ -119,7 +119,7 @@ proxies:
     headers:
       Host: 104.248.148.147
   udp: true
-- name: 🇸🇬SG-139.99.61.154-1782
+- name: 🇸🇬SG-139.99.61.154-1764
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -134,7 +134,7 @@ proxies:
     headers:
       Host: 139.99.61.154
   udp: true
-- name: 🇸🇬SG-15.235.202.196-1787
+- name: 🇸🇬SG-15.235.202.196-1769
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -149,7 +149,7 @@ proxies:
     headers:
       Host: 15.235.202.196
   udp: true
-- name: 🇸🇬SG-103.253.26.134-1922
+- name: 🇸🇬SG-103.253.26.134-1904
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -164,7 +164,7 @@ proxies:
     headers:
       Host: eeh7iewe.com
   udp: true
-- name: 🇸🇬SG-180.215.130.123-1940
+- name: 🇸🇬SG-180.215.130.123-1922
   server: cvs-deo.shopeemobile.com
   port: 11584
   type: vmess
@@ -179,7 +179,7 @@ proxies:
     headers:
       Host: 180.215.130.123
   udp: true
-- name: 🇸🇬SG-139.99.61.53-2370
+- name: 🇸🇬SG-139.99.61.53-2352
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -193,6 +193,21 @@ proxies:
     path: /
     headers:
       Host: 139.99.61.53
+  udp: true
+- name: 🏁RELAY-162.159.128.7-0005
+  server: cvs-deo.shopeemobile.com
+  port: 443
+  type: vmess
+  uuid: 6fea1649-425b-4092-bf53-29792152c925
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /sshkit/Ertusg86/635014638c264/
+    headers:
+      Host: sg-lb.vhax.net
   udp: true
 - name: 🏁RELAY-162.159.135.42-0006
   server: cvs-deo.shopeemobile.com
@@ -209,37 +224,7 @@ proxies:
     headers:
       Host: do9.yyhm9.com
   udp: true
-- name: 🏁RELAY-162.159.128.7-0008
-  server: cvs-deo.shopeemobile.com
-  port: 443
-  type: vmess
-  uuid: 6fea1649-425b-4092-bf53-29792152c925
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /sshkit/Ertusg86/635014638c264/
-    headers:
-      Host: sg-lb.vhax.net
-  udp: true
-- name: 🏁RELAY-162.159.128.7-0011
-  server: cvs-deo.shopeemobile.com
-  port: 443
-  type: vmess
-  uuid: 82d5ea73-8002-4319-cd3c-29d1560bd290
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /dsadsa1dsadsa33434
-    headers:
-      Host: xjp4h.mayaa.ml
-  udp: true
-- name: 🏁RELAY-162.159.135.42-0012
+- name: 🏁RELAY-162.159.135.42-0007
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -254,22 +239,7 @@ proxies:
     headers:
       Host: gcoresg.sylu.cyou
   udp: true
-- name: 🏁RELAY-172.67.215.250-0014
-  server: cvs-deo.shopeemobile.com
-  port: 80
-  type: vmess
-  uuid: a63b1080-1b4c-4c55-b073-aec6f5689d94
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /zh-cn/download
-    headers:
-      Host: a.189.cn
-  udp: true
-- name: 🏁RELAY-141.101.114.32-0020
+- name: 🏁RELAY-141.101.114.32-0017
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -285,7 +255,7 @@ proxies:
     headers:
       Host: lg10.cfcdn1.xyz
   udp: true
-- name: 🏁RELAY-190.93.245.170-0022
+- name: 🏁RELAY-190.93.245.170-0019
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -301,7 +271,7 @@ proxies:
     headers:
       Host: opfr1.v2rayfree1.xyz
   udp: true
-- name: 🏁RELAY-190.93.245.3-0023
+- name: 🏁RELAY-190.93.245.3-0020
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -317,7 +287,7 @@ proxies:
     headers:
       Host: oplg1.zhujicn2.com
   udp: true
-- name: 🏁RELAY-198.41.212.100-0026
+- name: 🏁RELAY-198.41.212.100-0023
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -333,37 +303,7 @@ proxies:
     headers:
       Host: lg1.cfcdn3.xyz
   udp: true
-- name: 🏁RELAY-141.193.213.20-0030
-  server: cvs-deo.shopeemobile.com
-  port: 443
-  type: vmess
-  uuid: c6747da4-fb2e-4a2a-bdb7-8614bdd6b0b3
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /sshkit/1736960111/63859bc177a33/
-    headers:
-      Host: sg3-v2ray.sshkit.org
-  udp: true
-- name: 🏁RELAY-162.159.128.7-0035
-  server: cvs-deo.shopeemobile.com
-  port: 443
-  type: vmess
-  uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /shirker
-    headers:
-      Host: hk.sharecentre.online
-  udp: true
-- name: 🏁RELAY-141.101.115.100-0040
+- name: 🏁RELAY-141.101.115.100-0029
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -379,7 +319,37 @@ proxies:
     headers:
       Host: lg1.cfcdn2.xyz
   udp: true
-- name: 🏁RELAY-190.93.245.2-0053
+- name: 🏁RELAY-141.193.213.20-0030
+  server: cvs-deo.shopeemobile.com
+  port: 443
+  type: vmess
+  uuid: c6747da4-fb2e-4a2a-bdb7-8614bdd6b0b3
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /sshkit/1736960111/63859b5b38f53/
+    headers:
+      Host: sg1-v2ray.sshkit.org
+  udp: true
+- name: 🏁RELAY-162.159.128.7-0033
+  server: cvs-deo.shopeemobile.com
+  port: 443
+  type: vmess
+  uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /shirker
+    headers:
+      Host: hk.sharecentre.online
+  udp: true
+- name: 🏁RELAY-190.93.245.2-0037
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -394,7 +364,7 @@ proxies:
     headers:
       Host: lg1.trump2023.us
   udp: true
-- name: 🏁RELAY-198.41.212.150-0058
+- name: 🏁RELAY-198.41.212.150-0042
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -409,7 +379,7 @@ proxies:
     headers:
       Host: clash6.ssr-free.xyz
   udp: true
-- name: 🏁RELAY-23.227.38.100-0064
+- name: 🏁RELAY-23.227.38.100-0048
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -424,7 +394,52 @@ proxies:
     headers:
       Host: v2ray1.zhujicn2.org
   udp: true
-- name: 🏁RELAY-141.193.213.10-0098
+- name: 🏁RELAY-172.67.199.34-0063
+  server: cvs-deo.shopeemobile.com
+  port: 443
+  type: vmess
+  uuid: 90e83217-464d-4a61-df57-4361a60d9907
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: test4.alicfz.tk
+  udp: true
+- name: 🏁RELAY-172.67.200.107-0092
+  server: cvs-deo.shopeemobile.com
+  port: 8443
+  type: vmess
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /8cda48b3
+    headers:
+      Host: us-171-78.shoptunnel.live
+  udp: true
+- name: 🏁RELAY-172.67.199.34-0093
+  server: cvs-deo.shopeemobile.com
+  port: 443
+  type: vmess
+  uuid: 8b6dd709-4d4e-4b92-f542-54a676efbfe4
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /shares
+    headers:
+      Host: la.awsbest.com
+  udp: true
+- name: 🏁RELAY-141.193.213.10-0106
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -439,22 +454,7 @@ proxies:
     headers:
       Host: fr1.trump2023.org
   udp: true
-- name: 🏁RELAY-162.159.135.42-0108
-  server: cvs-deo.shopeemobile.com
-  port: 80
-  type: vmess
-  uuid: 8b6dd709-4d4e-4b92-f542-54a676efbfe4
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /shares
-    headers:
-      Host: la.awsbest.com
-  udp: true
-- name: 🏁RELAY-172.64.163.172-0109
+- name: 🏁RELAY-172.64.163.172-0116
   server: cvs-deo.shopeemobile.com
   port: 8880
   type: vmess
@@ -469,37 +469,7 @@ proxies:
     headers:
       Host: sg1021.hkaa0.tk
   udp: true
-- name: 🏁RELAY-172.67.198.165-0110
-  server: cvs-deo.shopeemobile.com
-  port: 443
-  type: vmess
-  uuid: 6a69acd2-ffe1-44eb-c51c-1afc049c7541
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /myblog
-    headers:
-      Host: vfly6.xyz
-  udp: true
-- name: 🏁RELAY-141.193.213.20-0126
-  server: cvs-deo.shopeemobile.com
-  port: 443
-  type: vmess
-  uuid: 615a1285-5848-42a1-9859-d4cb37b1fbd8
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /share
-    headers:
-      Host: us.awsbest.com
-  udp: true
-- name: 🏁RELAY-45.80.111.169-0134
+- name: 🏁RELAY-45.80.111.169-0138
   server: cvs-deo.shopeemobile.com
   port: 8880
   type: vmess
@@ -514,7 +484,7 @@ proxies:
     headers:
       Host: c8w6stpcephkomzy.gongyiyun.cf
   udp: true
-- name: 🏁RELAY-172.67.188.37-0141
+- name: 🏁RELAY-172.67.188.37-0145
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -529,7 +499,7 @@ proxies:
     headers:
       Host: surongwei.eu.org
   udp: true
-- name: 🏁RELAY-172.67.215.250-0430
+- name: 🏁RELAY-104.21.91.112-0434
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -545,7 +515,23 @@ proxies:
     headers:
       Host: hk80.sanfen001.pics
   udp: true
-- name: 🏁RELAY-23.227.38.33-0853
+- name: 🏁RELAY-141.193.213.20-0473
+  server: cvs-deo.shopeemobile.com
+  port: 443
+  type: vmess
+  uuid: 615a1285-5848-42a1-9859-d4cb37b1fbd8
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: us.awsbest.com
+  network: ws
+  ws-opts:
+    path: /share
+    headers:
+      Host: news.microsoft.com
+  udp: true
+- name: 🏁RELAY-23.227.38.33-0835
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -560,7 +546,7 @@ proxies:
     headers:
       Host: tgus.cloudflare.quest
   udp: true
-- name: 🏁RELAY-172.67.143.74-0862
+- name: 🏁RELAY-172.67.143.74-0844
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -575,7 +561,7 @@ proxies:
     headers:
       Host: pure.daycat.space
   udp: true
-- name: 🏁RELAY-172.64.144.100-0865
+- name: 🏁RELAY-172.64.144.100-0847
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -590,7 +576,7 @@ proxies:
     headers:
       Host: lg3.zhujicn2.com
   udp: true
-- name: 🏁RELAY-172.64.153.150-0866
+- name: 🏁RELAY-172.64.153.150-0848
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -605,7 +591,7 @@ proxies:
     headers:
       Host: lg5.zhujicn2.com
   udp: true
-- name: 🏁RELAY-141.101.115.2-0869
+- name: 🏁RELAY-141.101.115.2-0851
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -620,7 +606,7 @@ proxies:
     headers:
       Host: lg1.zhujicn2.com
   udp: true
-- name: 🏁RELAY-23.227.38.33-0871
+- name: 🏁RELAY-23.227.38.33-0853
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -635,7 +621,7 @@ proxies:
     headers:
       Host: linode.cloudflare.quest
   udp: true
-- name: 🏁RELAY-172.64.155.200-0873
+- name: 🏁RELAY-172.64.155.200-0855
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -650,7 +636,7 @@ proxies:
     headers:
       Host: lg4.zhujicn2.com
   udp: true
-- name: 🏁RELAY-23.227.38.33-0875
+- name: 🏁RELAY-23.227.38.33-0857
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -665,7 +651,7 @@ proxies:
     headers:
       Host: tguk.cloudflare.quest
   udp: true
-- name: 🏁RELAY-198.41.212.30-0877
+- name: 🏁RELAY-198.41.212.30-0859
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -680,7 +666,7 @@ proxies:
     headers:
       Host: lg2.zhujicn2.com
   udp: true
-- name: 🏁RELAY-172.67.218.162-0885
+- name: 🏁RELAY-172.67.218.162-0867
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -695,7 +681,7 @@ proxies:
     headers:
       Host: eu.ptuu.tk
   udp: true
-- name: 🏁RELAY-172.67.196.0-0886
+- name: 🏁RELAY-172.67.196.0-0868
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -710,7 +696,7 @@ proxies:
     headers:
       Host: localhoster.ml
   udp: true
-- name: 🏁RELAY-162.159.1.33-0895
+- name: 🏁RELAY-162.159.1.33-0877
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -725,7 +711,7 @@ proxies:
     headers:
       Host: pcs-referenced-camera-concerns.trycloudflare.com
   udp: true
-- name: 🏁RELAY-172.67.152.170-0897
+- name: 🏁RELAY-172.67.152.170-0879
   server: cvs-deo.shopeemobile.com
   port: 2052
   type: vmess
@@ -740,7 +726,7 @@ proxies:
     headers:
       Host: mahilu.site
   udp: true
-- name: 🏁RELAY-172.67.71.122-0898
+- name: 🏁RELAY-104.26.4.57-0880
   server: cvs-deo.shopeemobile.com
   port: 2095
   type: vmess
@@ -755,7 +741,7 @@ proxies:
     headers:
       Host: ssrsub.v03.ssrsub.com
   udp: true
-- name: 🏁RELAY-162.159.137.249-0900
+- name: 🏁RELAY-162.159.137.249-0882
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -770,7 +756,7 @@ proxies:
     headers:
       Host: nest-emily-healing-h.trycloudflare.com
   udp: true
-- name: 🏁RELAY-23.227.39.24-0903
+- name: 🏁RELAY-23.227.39.24-0885
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -785,7 +771,7 @@ proxies:
     headers:
       Host: per-essex-patterns-bowling.trycloudflare.com
   udp: true
-- name: 🏁RELAY-94.140.0.110-0904
+- name: 🏁RELAY-94.140.0.110-0886
   server: cvs-deo.shopeemobile.com
   port: 8880
   type: vmess
@@ -800,7 +786,7 @@ proxies:
     headers:
       Host: food.zhaal.ir
   udp: true
-- name: 🏁RELAY-104.16.148.244-0907
+- name: 🏁RELAY-104.16.148.244-0889
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -815,7 +801,7 @@ proxies:
     headers:
       Host: bibliographic-sword-sequence-advertisers.trycloudflare.com
   udp: true
-- name: 🏁RELAY-162.159.134.23-0911
+- name: 🏁RELAY-162.159.134.23-0893
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -830,7 +816,7 @@ proxies:
     headers:
       Host: championship-bidding-oxygen-brochure.trycloudflare.com
   udp: true
-- name: 🏁RELAY-23.227.38.23-0913
+- name: 🏁RELAY-23.227.38.23-0895
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -845,7 +831,7 @@ proxies:
     headers:
       Host: uh-lawyers-instruments-kernel.trycloudflare.com
   udp: true
-- name: 🏁RELAY-162.159.130.208-0914
+- name: 🏁RELAY-162.159.130.208-0896
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -860,7 +846,7 @@ proxies:
     headers:
       Host: widescreen-instruction-breakdown-postage.trycloudflare.com
   udp: true
-- name: 🏁RELAY-172.67.116.48-0920
+- name: 🏁RELAY-172.67.116.48-0902
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -875,7 +861,7 @@ proxies:
     headers:
       Host: wap.hostmjj.com
   udp: true
-- name: 🏁RELAY-104.21.8.157-0923
+- name: 🏁RELAY-104.21.8.157-0905
   server: cvs-deo.shopeemobile.com
   port: 2082
   type: vmess
@@ -890,7 +876,7 @@ proxies:
     headers:
       Host: s1c.v2.v001sss.xyz
   udp: true
-- name: 🏁RELAY-104.21.234.52-0926
+- name: 🏁RELAY-104.21.234.52-0908
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -905,7 +891,7 @@ proxies:
     headers:
       Host: a.prapt1.ir
   udp: true
-- name: 🏁RELAY-172.67.197.47-0930
+- name: 🏁RELAY-172.67.197.47-0912
   server: cvs-deo.shopeemobile.com
   port: 8443
   type: vmess
@@ -920,7 +906,7 @@ proxies:
     headers:
       Host: t1.620720.xyz
   udp: true
-- name: 🏁RELAY-170.114.46.6-0934
+- name: 🏁RELAY-170.114.45.6-0916
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -936,7 +922,7 @@ proxies:
     headers:
       Host: node4.rtxconfigz.com
   udp: true
-- name: 🏁RELAY-104.18.17.77-0937
+- name: 🏁RELAY-104.18.16.77-0919
   server: cvs-deo.shopeemobile.com
   port: 2083
   type: vmess
@@ -952,7 +938,7 @@ proxies:
     headers:
       Host: hgtrojan.zabc.net
   udp: true
-- name: 🏁RELAY-104.21.43.81-0940
+- name: 🏁RELAY-104.21.43.81-0922
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -968,7 +954,7 @@ proxies:
     headers:
       Host: cg1c14.waimaojd.com
   udp: true
-- name: 🏁RELAY-1.1.1.1-0971
+- name: 🏁RELAY-1.1.1.1-0953
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -984,7 +970,7 @@ proxies:
     headers:
       Host: usbk.cfip.top
   udp: true
-- name: 🏁RELAY-104.19.45.50-0979
+- name: 🏁RELAY-104.19.45.50-0961
   server: cvs-deo.shopeemobile.com
   port: 2082
   type: vmess
@@ -999,7 +985,7 @@ proxies:
     headers:
       Host: ip26.6929198.xyz
   udp: true
-- name: 🏁RELAY-172.64.167.35-0981
+- name: 🏁RELAY-172.64.167.35-0963
   server: cvs-deo.shopeemobile.com
   port: 2095
   type: vmess
@@ -1014,7 +1000,7 @@ proxies:
     headers:
       Host: ip21.6016725.xyz
   udp: true
-- name: 🏁RELAY-104.18.37.116-1333
+- name: 🏁RELAY-104.18.37.116-1315
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1029,7 +1015,7 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
   udp: true
-- name: 🏁RELAY-172.67.179.112-1349
+- name: 🏁RELAY-104.21.64.83-1331
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1044,7 +1030,7 @@ proxies:
     headers:
       Host: mute-math-d64e.0e503992ad7026.woRKERS.DeV
   udp: true
-- name: 🏁RELAY-188.114.96.2-1350
+- name: 🏁RELAY-188.114.96.2-1332
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1059,7 +1045,7 @@ proxies:
     headers:
       Host: www.windowsmsidownloads.com
   udp: true
-- name: 🏁RELAY-172.64.145.93-1352
+- name: 🏁RELAY-172.64.145.93-1334
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1074,7 +1060,7 @@ proxies:
     headers:
       Host: guanwang.awsno.com
   udp: true
-- name: 🏁RELAY-102.177.189.101-1360
+- name: 🏁RELAY-102.177.189.101-1342
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1089,7 +1075,7 @@ proxies:
     headers:
       Host: 4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat
   udp: true
-- name: 🏁RELAY-104.17.229.103-1361
+- name: 🏁RELAY-104.17.229.103-1343
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1104,7 +1090,7 @@ proxies:
     headers:
       Host: www.windowssearchtools.com
   udp: true
-- name: 🏁RELAY-104.20.77.131-1363
+- name: 🏁RELAY-104.20.77.131-1345
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1119,7 +1105,7 @@ proxies:
     headers:
       Host: tree.blanku.me
   udp: true
-- name: 🏁RELAY-172.67.156.121-1368
+- name: 🏁RELAY-172.67.156.121-1350
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1134,7 +1120,7 @@ proxies:
     headers:
       Host: www.gptcloudai.com
   udp: true
-- name: 🏁RELAY-188.114.96.145-1372
+- name: 🏁RELAY-188.114.96.145-1354
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1149,7 +1135,7 @@ proxies:
     headers:
       Host: tr1-smart.adelping.com
   udp: true
-- name: 🏁RELAY-104.21.80.204-1374
+- name: 🏁RELAY-104.21.80.204-1356
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1164,7 +1150,7 @@ proxies:
     headers:
       Host: US032024.ssgreen.org
   udp: true
-- name: 🏁RELAY-104.18.37.214-1378
+- name: 🏁RELAY-104.18.37.214-1360
   server: cvs-deo.shopeemobile.com
   port: 2082
   type: vmess
@@ -1179,7 +1165,7 @@ proxies:
     headers:
       Host: PineApple.CLOUDFLARE.QUEST
   udp: true
-- name: 🏁RELAY-104.19.47.190-1383
+- name: 🏁RELAY-104.19.47.190-1365
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -1194,7 +1180,7 @@ proxies:
     headers:
       Host: oiictw.yydsii.com
   udp: true
-- name: 🏁RELAY-162.159.128.7-1389
+- name: 🏁RELAY-162.159.128.7-1371
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1209,7 +1195,7 @@ proxies:
     headers:
       Host: amshare.jingledev.me
   udp: true
-- name: 🏁RELAY-162.159.152.2-1392
+- name: 🏁RELAY-162.159.153.2-1374
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1224,7 +1210,7 @@ proxies:
     headers:
       Host: go.daluquan.top
   udp: true
-- name: 🏁RELAY-172.67.183.208-1393
+- name: 🏁RELAY-172.67.183.208-1375
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1239,7 +1225,7 @@ proxies:
     headers:
       Host: jp2.1vpn.sbs
   udp: true
-- name: 🏁RELAY-104.17.171.34-1406
+- name: 🏁RELAY-104.17.171.34-1388
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1254,7 +1240,7 @@ proxies:
     headers:
       Host: ccs.hostmjj.com
   udp: true
-- name: 🏁RELAY-172.67.174.37-1461
+- name: 🏁RELAY-104.21.89.181-1443
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -1269,7 +1255,7 @@ proxies:
     headers:
       Host: icu4.mac2win.top
   udp: true
-- name: 🏁RELAY-104.21.91.73-1491
+- name: 🏁RELAY-104.21.91.73-1473
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1284,7 +1270,7 @@ proxies:
     headers:
       Host: adenc35.fixedlfoat.top
   udp: true
-- name: 🏁RELAY-172.67.206.124-1496
+- name: 🏁RELAY-172.67.206.124-1478
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1299,7 +1285,7 @@ proxies:
     headers:
       Host: rlhrwtqusd.site
   udp: true
-- name: 🏁RELAY-104.21.44.106-1497
+- name: 🏁RELAY-172.67.198.187-1479
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1314,7 +1300,7 @@ proxies:
     headers:
       Host: xmivideo.cfd
   udp: true
-- name: 🏁RELAY-172.67.211.199-1508
+- name: 🏁RELAY-172.67.211.199-1490
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -1329,7 +1315,7 @@ proxies:
     headers:
       Host: www.darkroom.lol
   udp: true
-- name: 🏁RELAY-104.21.82.183-1509
+- name: 🏁RELAY-104.21.82.183-1491
   server: cvs-deo.shopeemobile.com
   port: 8880
   type: vmess
@@ -1344,7 +1330,7 @@ proxies:
     headers:
       Host: server26.beheshtbaneh.com
   udp: true
-- name: 🏁RELAY-104.21.76.77-1511
+- name: 🏁RELAY-104.21.76.77-1493
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1359,7 +1345,7 @@ proxies:
     headers:
       Host: app.dingtalk.com
   udp: true
-- name: 🏁RELAY-104.16.148.244-1513
+- name: 🏁RELAY-104.16.148.244-1495
   server: cvs-deo.shopeemobile.com
   port: 2086
   type: vmess
@@ -1374,7 +1360,7 @@ proxies:
     headers:
       Host: ip006.freegradely.xyz
   udp: true
-- name: 🏁RELAY-104.16.164.228-1514
+- name: 🏁RELAY-104.16.164.228-1496
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1389,7 +1375,7 @@ proxies:
     headers:
       Host: sssub.v2.001.ssrsub.com
   udp: true
-- name: 🏁RELAY-104.26.0.56-1519
+- name: 🏁RELAY-104.26.0.56-1501
   server: cvs-deo.shopeemobile.com
   port: 2086
   type: vmess
@@ -1404,7 +1390,7 @@ proxies:
     headers:
       Host: ip14.freegradely.xyz
   udp: true
-- name: 🏁RELAY-162.159.137.178-1534
+- name: 🏁RELAY-162.159.137.178-1516
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1419,7 +1405,7 @@ proxies:
     headers:
       Host: 165067316419432025062817003642514.s15.chibaba.filegear-sg.me
   udp: true
-- name: 🏁RELAY-104.21.0.0-1535
+- name: 🏁RELAY-104.21.0.0-1517
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1434,7 +1420,7 @@ proxies:
     headers:
       Host: sims-museum-mental-listening.trycloudflare.com
   udp: true
-- name: 🏁RELAY-104.18.34.152-1537
+- name: 🏁RELAY-172.64.146.70-1519
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1449,7 +1435,7 @@ proxies:
     headers:
       Host: wv-bs-portrait-glad.trycloudflare.com
   udp: true
-- name: 🏁RELAY-104.18.41.190-1538
+- name: 🏁RELAY-104.18.41.190-1520
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1464,7 +1450,7 @@ proxies:
     headers:
       Host: us01.secntre.com
   udp: true
-- name: 🏁RELAY-104.16.61.8-1539
+- name: 🏁RELAY-104.16.61.8-1521
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -1479,7 +1465,7 @@ proxies:
     headers:
       Host: 6c47-butterfly-6c47.yexoji3749.workers.dev
   udp: true
-- name: 🏁RELAY-104.16.61.8-1540
+- name: 🏁RELAY-104.16.61.8-1522
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1494,7 +1480,7 @@ proxies:
     headers:
       Host: hdfy6d3.freelines.net
   udp: true
-- name: 🏁RELAY-104.17.254.241-1568
+- name: 🏁RELAY-104.17.254.241-1550
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -1509,7 +1495,7 @@ proxies:
     headers:
       Host: n1w3napp4.clockdeny.eu
   udp: true
-- name: 🏁RELAY-104.18.2.186-1569
+- name: 🏁RELAY-104.18.2.186-1551
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1524,7 +1510,7 @@ proxies:
     headers:
       Host: b3.iraniancp.click
   udp: true
-- name: 🏁RELAY-104.21.16.100-1570
+- name: 🏁RELAY-104.21.16.100-1552
   server: cvs-deo.shopeemobile.com
   port: 2053
   type: vmess
@@ -1539,7 +1525,7 @@ proxies:
     headers:
       Host: qurantv.iribquran.com
   udp: true
-- name: 🏁RELAY-185.146.173.25-1586
+- name: 🏁RELAY-185.146.173.25-1568
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1554,7 +1540,7 @@ proxies:
     headers:
       Host: google.whatsapp.snapp.torob.basalam.safari-df.ir.
   udp: true
-- name: 🏁RELAY-172.67.214.33-1587
+- name: 🏁RELAY-172.67.214.33-1569
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1569,7 +1555,7 @@ proxies:
     headers:
       Host: test2.flha.ru
   udp: true
-- name: 🏁RELAY-172.66.40.10-1641
+- name: 🏁RELAY-172.66.40.10-1623
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1584,7 +1570,7 @@ proxies:
     headers:
       Host: 38.72img.xyz
   udp: true
-- name: 🏁RELAY-198.41.203.6-1646
+- name: 🏁RELAY-198.41.203.6-1628
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1599,7 +1585,7 @@ proxies:
     headers:
       Host: fr2.cfcdn4.xyz
   udp: true
-- name: 🏁RELAY-104.21.16.156-1648
+- name: 🏁RELAY-172.67.213.172-1630
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1614,7 +1600,7 @@ proxies:
     headers:
       Host: uk.xlkjjs.top
   udp: true
-- name: 🏁RELAY-141.101.115.121-1651
+- name: 🏁RELAY-141.101.115.121-1633
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1629,7 +1615,7 @@ proxies:
     headers:
       Host: lg30.cfcdn3.xyz
   udp: true
-- name: 🏁RELAY-172.64.154.222-1667
+- name: 🏁RELAY-172.64.154.222-1649
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1644,7 +1630,7 @@ proxies:
     headers:
       Host: lg1.cfcdn1.xyz
   udp: true
-- name: 🏁RELAY-141.101.114.20-1668
+- name: 🏁RELAY-141.101.114.20-1650
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1659,7 +1645,7 @@ proxies:
     headers:
       Host: clash1.trump2023.net
   udp: true
-- name: 🏁RELAY-172.67.170.169-1686
+- name: 🏁RELAY-104.21.47.75-1668
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1674,7 +1660,7 @@ proxies:
     headers:
       Host: buyvm.imkcp.eu.org
   udp: true
-- name: 🏁RELAY-172.64.150.170-1687
+- name: 🏁RELAY-172.64.150.170-1669
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1689,7 +1675,7 @@ proxies:
     headers:
       Host: 001frg.pages.dev
   udp: true
-- name: 🏁RELAY-23.227.38.23-1692
+- name: 🏁RELAY-23.227.38.23-1674
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1704,7 +1690,7 @@ proxies:
     headers:
       Host: oplg1.cfcdn2.xyz
   udp: true
-- name: 🏁RELAY-172.66.44.197-1736
+- name: 🏁RELAY-172.66.44.197-1718
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1719,7 +1705,7 @@ proxies:
     headers:
       Host: d.pgypgykmoljklj.xyz
   udp: true
-- name: 🏁RELAY-172.67.178.127-1745
+- name: 🏁RELAY-172.67.178.127-1727
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1734,7 +1720,7 @@ proxies:
     headers:
       Host: en1.wanwushenghua.me
   udp: true
-- name: 🏁RELAY-172.67.132.15-1749
+- name: 🏁RELAY-172.67.132.15-1731
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1749,7 +1735,7 @@ proxies:
     headers:
       Host: ming2.kiwireich.com
   udp: true
-- name: 🏁RELAY-104.26.9.112-1750
+- name: 🏁RELAY-104.26.8.112-1732
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1764,7 +1750,7 @@ proxies:
     headers:
       Host: lv.awsbest.com
   udp: true
-- name: 🏁RELAY-172.67.77.95-1751
+- name: 🏁RELAY-172.67.77.95-1733
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1779,7 +1765,7 @@ proxies:
     headers:
       Host: nat.998808.xyz
   udp: true
-- name: 🏁RELAY-104.18.13.15-1753
+- name: 🏁RELAY-104.18.13.15-1735
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1794,7 +1780,7 @@ proxies:
     headers:
       Host: buyvm.proxypool.ga
   udp: true
-- name: 🏁RELAY-104.19.174.68-1754
+- name: 🏁RELAY-104.19.173.68-1736
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1809,7 +1795,7 @@ proxies:
     headers:
       Host: by.6111.online
   udp: true
-- name: 🏁RELAY-104.19.36.160-1755
+- name: 🏁RELAY-104.19.36.160-1737
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1824,7 +1810,7 @@ proxies:
     headers:
       Host: restless-haze-599b.zjjcool.workers.dev
   udp: true
-- name: 🏁RELAY-104.21.48.161-1756
+- name: 🏁RELAY-104.21.48.161-1738
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1839,7 +1825,7 @@ proxies:
     headers:
       Host: cdnde.irteyz.today
   udp: true
-- name: 🏁RELAY-104.25.52.187-1759
+- name: 🏁RELAY-104.25.52.187-1741
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1854,7 +1840,7 @@ proxies:
     headers:
       Host: free.frli.xyz
   udp: true
-- name: 🏁RELAY-172.66.0.218-1783
+- name: 🏁RELAY-172.66.0.218-1765
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1869,7 +1855,7 @@ proxies:
     headers:
       Host: speed.cloudflare.com
   udp: true
-- name: 🏁RELAY-104.20.36.161-1786
+- name: 🏁RELAY-104.20.36.161-1768
   server: cvs-deo.shopeemobile.com
   port: 2086
   type: vmess
@@ -1884,7 +1870,7 @@ proxies:
     headers:
       Host: RACKNERD.COM
   udp: true
-- name: 🏁RELAY-104.26.8.76-1788
+- name: 🏁RELAY-172.67.69.244-1770
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1899,7 +1885,7 @@ proxies:
     headers:
       Host: powerservice.com
   udp: true
-- name: 🏁RELAY-104.16.89.44-1790
+- name: 🏁RELAY-104.16.89.44-1772
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -1914,22 +1900,7 @@ proxies:
     headers:
       Host: 104.16.89.44
   udp: true
-- name: 🏁RELAY-173.245.49.23-1796
-  server: cvs-deo.shopeemobile.com
-  port: 8443
-  type: vmess
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 173.245.49.23
-  udp: true
-- name: 🏁RELAY-104.21.90.210-1819
+- name: 🏁RELAY-104.21.90.210-1801
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1944,7 +1915,7 @@ proxies:
     headers:
       Host: icook.hk
   udp: true
-- name: 🏁RELAY-104.21.96.54-1834
+- name: 🏁RELAY-104.21.96.54-1816
   server: cvs-deo.shopeemobile.com
   port: 23245
   type: vmess
@@ -1959,7 +1930,7 @@ proxies:
     headers:
       Host: jp04.170203.xyz
   udp: true
-- name: 🏁RELAY-172.67.215.250-1836
+- name: 🏁RELAY-104.21.91.112-1818
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1974,7 +1945,7 @@ proxies:
     headers:
       Host: hk80-2.sanfen001.pics
   udp: true
-- name: 🏁RELAY-104.21.91.112-1838
+- name: 🏁RELAY-104.21.91.112-1820
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -1989,7 +1960,7 @@ proxies:
     headers:
       Host: us80-3.sanfen001.pics
   udp: true
-- name: 🏁RELAY-104.21.75.120-1840
+- name: 🏁RELAY-104.21.75.120-1822
   server: cvs-deo.shopeemobile.com
   port: 2053
   type: vmess
@@ -2004,7 +1975,7 @@ proxies:
     headers:
       Host: namer-us-sea-01-edgecast.qdns.live
   udp: true
-- name: 🏁RELAY-104.26.5.57-1847
+- name: 🏁RELAY-104.26.5.57-1829
   server: cvs-deo.shopeemobile.com
   port: 8080
   type: vmess
@@ -2019,7 +1990,7 @@ proxies:
     headers:
       Host: russia.com
   udp: true
-- name: 🏁RELAY-172.67.201.142-1865
+- name: 🏁RELAY-172.67.201.142-1847
   server: cvs-deo.shopeemobile.com
   port: 45443
   type: vmess
@@ -2034,7 +2005,7 @@ proxies:
     headers:
       Host: fa.clashzone.xyz
   udp: true
-- name: 🏁RELAY-172.67.142.21-1871
+- name: 🏁RELAY-172.67.142.21-1853
   server: cvs-deo.shopeemobile.com
   port: 18254
   type: vmess
@@ -2049,7 +2020,7 @@ proxies:
     headers:
       Host: azsh01.1aba.cn
   udp: true
-- name: 🏁RELAY-104.21.91.112-1884
+- name: 🏁RELAY-104.21.91.112-1866
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -2064,7 +2035,7 @@ proxies:
     headers:
       Host: sg80-2.sanfen001.pics
   udp: true
-- name: 🏁RELAY-172.67.178.55-1889
+- name: 🏁RELAY-172.67.178.55-1871
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2079,7 +2050,7 @@ proxies:
     headers:
       Host: www.aoopmiss.cf
   udp: true
-- name: 🏁RELAY-198.41.212.92-1891
+- name: 🏁RELAY-198.41.212.92-1873
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2094,7 +2065,7 @@ proxies:
     headers:
       Host: www.998808.xyz
   udp: true
-- name: 🏁RELAY-104.21.49.65-1895
+- name: 🏁RELAY-104.21.49.65-1877
   server: cvs-deo.shopeemobile.com
   port: 2083
   type: vmess
@@ -2109,7 +2080,7 @@ proxies:
     headers:
       Host: xui.mycf.ml
   udp: true
-- name: 🏁RELAY-104.21.5.27-1900
+- name: 🏁RELAY-172.67.132.199-1882
   server: cvs-deo.shopeemobile.com
   port: 20000
   type: vmess
@@ -2124,7 +2095,7 @@ proxies:
     headers:
       Host: cctv.com
   udp: true
-- name: 🏁RELAY-104.21.16.156-1903
+- name: 🏁RELAY-172.67.213.172-1885
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2139,7 +2110,7 @@ proxies:
     headers:
       Host: tw.xlkjjs.top
   udp: true
-- name: 🏁RELAY-104.21.5.27-1908
+- name: 🏁RELAY-104.21.5.27-1890
   server: cvs-deo.shopeemobile.com
   port: 20000
   type: vmess
@@ -2154,7 +2125,7 @@ proxies:
     headers:
       Host: cctv.com
   udp: true
-- name: 🏁RELAY-172.67.220.13-1927
+- name: 🏁RELAY-104.21.43.51-1909
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -2169,7 +2140,7 @@ proxies:
     headers:
       Host: exa.nextvpn.cc
   udp: true
-- name: 🏁RELAY-104.22.25.131-1944
+- name: 🏁RELAY-104.22.25.131-1926
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -2184,7 +2155,7 @@ proxies:
     headers:
       Host: id5.v2rayserv.com
   udp: true
-- name: 🏁RELAY-172.67.147.168-1960
+- name: 🏁RELAY-104.21.41.148-1942
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -2199,7 +2170,7 @@ proxies:
     headers:
       Host: www.sttlink.cc
   udp: true
-- name: 🏁RELAY-172.67.178.168-1961
+- name: 🏁RELAY-104.21.17.233-1943
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2214,7 +2185,7 @@ proxies:
     headers:
       Host: wi.saintink.eu.org
   udp: true
-- name: 🏁RELAY-172.67.131.245-1964
+- name: 🏁RELAY-172.67.131.245-1946
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2229,7 +2200,7 @@ proxies:
     headers:
       Host: series-v1.samanehha.co
   udp: true
-- name: 🏁RELAY-185.148.105.52-1967
+- name: 🏁RELAY-185.148.105.52-1949
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2244,7 +2215,7 @@ proxies:
     headers:
       Host: mbt.ircf.space
   udp: true
-- name: 🏁RELAY-104.21.17.233-1968
+- name: 🏁RELAY-104.21.17.233-1950
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2259,7 +2230,7 @@ proxies:
     headers:
       Host: ip.saintink.eu.org
   udp: true
-- name: 🏁RELAY-172.67.179.114-1969
+- name: 🏁RELAY-104.21.64.85-1951
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2274,7 +2245,7 @@ proxies:
     headers:
       Host: fake.id.workers.dev
   udp: true
-- name: 🏁RELAY-162.159.137.232-1970
+- name: 🏁RELAY-162.159.128.233-1952
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2289,7 +2260,7 @@ proxies:
     headers:
       Host: discord.com
   udp: true
-- name: 🏁RELAY-104.21.24.96-1971
+- name: 🏁RELAY-172.67.218.39-1953
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2304,7 +2275,7 @@ proxies:
     headers:
       Host: dbr3fqf4y53gd4uydq82nu4x.fq83h3g4g4221vh5dn9.workers.dev
   udp: true
-- name: 🏁RELAY-141.101.121.157-1974
+- name: 🏁RELAY-141.101.121.157-1956
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2319,7 +2290,7 @@ proxies:
     headers:
       Host: cf.dalazhi.eu.org
   udp: true
-- name: 🏁RELAY-172.64.146.48-1975
+- name: 🏁RELAY-172.64.146.48-1957
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2334,7 +2305,7 @@ proxies:
     headers:
       Host: bluehost.com
   udp: true
-- name: 🏁RELAY-104.21.19.132-1978
+- name: 🏁RELAY-104.21.19.132-1960
   server: cvs-deo.shopeemobile.com
   port: 2095
   type: vmess
@@ -2349,7 +2320,7 @@ proxies:
     headers:
       Host: amszxc.66666654.xyz
   udp: true
-- name: 🏁RELAY-172.67.207.209-1990
+- name: 🏁RELAY-172.67.207.209-1972
   server: cvs-deo.shopeemobile.com
   port: 2082
   type: vmess
@@ -2364,7 +2335,22 @@ proxies:
     headers:
       Host: hao.huaqian.icu
   udp: true
-- name: 🏁RELAY-104.21.57.84-2012
+- name: 🏁RELAY-172.67.198.165-1975
+  server: cvs-deo.shopeemobile.com
+  port: 443
+  type: vmess
+  uuid: 6a69acd2-ffe1-44eb-c51c-1afc049c7541
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /myblog
+    headers:
+      Host: vfly6.xyz
+  udp: true
+- name: 🏁RELAY-104.21.57.84-1994
   server: cvs-deo.shopeemobile.com
   port: 8443
   type: vmess
@@ -2379,7 +2365,7 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   udp: true
-- name: 🏁RELAY-172.67.215.250-2052
+- name: 🏁RELAY-104.21.91.112-2034
   server: cvs-deo.shopeemobile.com
   port: 80
   type: vmess
@@ -2394,7 +2380,7 @@ proxies:
     headers:
       Host: hk80.sanfen001.pics
   udp: true
-- name: 🏁RELAY-104.21.17.233-8125
+- name: 🏁RELAY-172.67.178.168-8143
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
@@ -2409,7 +2395,7 @@ proxies:
     headers:
       Host: ip.saintink.eu.org
   udp: true
-- name: 🏁RELAY-162.159.128.233-8167
+- name: 🏁RELAY-162.159.128.233-8185
   server: cvs-deo.shopeemobile.com
   port: 443
   type: vmess
